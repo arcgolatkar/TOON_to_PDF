@@ -1,0 +1,360 @@
+(
+  schemas: [
+    # Header
+    (
+      content: (
+        type: "text"
+        text: "ARCHIT GOLATKAR"
+        fontSize: 22
+        bold: true
+      )
+      position: ( x: 205, y: 50 )
+    ),
+    (
+      content: (
+        type: "text"
+        text: "College Park, MD | (240)501-6464 | arcgolatkar@gmail.com | Linkedin | Github"
+        fontSize: 10
+      )
+      position: ( x: 130, y: 75 )
+    ),
+
+    # Summary
+    (
+      content: (
+        type: "text"
+        text: "SUMMARY"
+        fontSize: 12
+        bold: true
+        color: [0.1, 0.1, 0.1]
+      )
+      position: ( x: 72, y: 100 )
+    ),
+    (
+      content: (
+        type: "line"
+      )
+      position: ( x: 72, y: 112, x2: 540, y2: 112 )
+    ),
+    (
+      content: (
+        type: "text"
+        text: "Machine Learning graduate student at UMD with hands-on experience building production-ready AI/ML systems, including LLM fine-tuning, agentic AI, RAG-based chatbots, and graph-based modeling. Strong Python and deep learning background, with applied work across healthcare, finance, and education domains using cloud-native architectures and modern Machine Learning tooling."
+        lineHeight: 1.4
+        fontSize: 10
+      )
+      position: ( x: 72, y: 120 )
+    ),
+
+    # Education
+    (
+      content: (
+        type: "text"
+        text: "EDUCATION"
+        fontSize: 12
+        bold: true
+        color: [0.1, 0.1, 0.1]
+      )
+      position: ( x: 72, y: 180 )
+    ),
+    (
+      content: (
+        type: "line"
+      )
+      position: ( x: 72, y: 192, x2: 540, y2: 192 )
+    ),
+    (
+      content: (
+        type: "text"
+        text: "University of Maryland, College Park"
+        bold: true
+        fontSize: 10
+      )
+      position: ( x: 72, y: 200 )
+    ),
+    (
+      content: (
+        type: "text"
+        text: "May 2026"
+        bold: true
+        fontSize: 10
+      )
+      position: ( x: 450, y: 200 )
+    ),
+    (
+      content: (
+        type: "text"
+        text: "Master of Science, Machine Learning (GPA: 3.4/4.0)"
+        fontSize: 10
+      )
+      position: ( x: 72, y: 215 )
+    ),
+    (
+      content: (
+        type: "text"
+        text: "Birla Institute of Technology and Science, Pilani"
+        bold: true
+        fontSize: 10
+      )
+      position: ( x: 72, y: 235 )
+    ),
+    (
+      content: (
+        type: "text"
+        text: "Jun 2022"
+        bold: true
+        fontSize: 10
+      )
+      position: ( x: 450, y: 235 )
+    ),
+    (
+      content: (
+        type: "text"
+         text: "Bachelor of Engineering, Mechanical (Minor: Data Science) (GPA - 3.7/4.0)"
+        fontSize: 10
+      )
+      position: ( x: 72, y: 250 )
+    ),
+
+    # Work Experience
+    (
+      content: (
+        type: "text"
+        text: "WORK EXPERIENCE / INTERNSHIP"
+        fontSize: 12
+        bold: true
+        color: [0.1, 0.1, 0.1]
+      )
+      position: ( x: 72, y: 275 )
+    ),
+    (
+      content: (
+        type: "line"
+      )
+      position: ( x: 72, y: 287, x2: 540, y2: 287 )
+    ),
+    (
+      content: (
+        type: "text"
+        text: "Data Scientist Intern | Otsuka Pharmaceuticals Inc."
+        bold: true
+        fontSize: 10
+      )
+      position: ( x: 72, y: 295 )
+    ),
+    (
+      content: (
+        type: "text"
+        text: "May 2025 - Aug 2025"
+        bold: true
+        fontSize: 10
+      )
+      position: ( x: 410, y: 295 )
+    ),
+    (
+      content: (
+        type: "bullet"
+        text: "Developed an agentic LLM-based email compliance system on Dataiku, reducing false positives by an estimated ~70%."
+        fontSize: 10
+      )
+      position: ( x: 82, y: 310 )
+    ),
+    (
+      content: (
+        type: "bullet"
+        text: "Analyzed PKU patient journeys using graph-based modeling to identify patterns among gold-standard cases."
+        fontSize: 10
+      )
+      position: ( x: 82, y: 325 )
+    ),
+     (
+      content: (
+        type: "text"
+        text: "AI/ML Software Engineer | Division of IT, UMD"
+        bold: true
+        fontSize: 10
+      )
+      position: ( x: 72, y: 345 )
+    ),
+    (
+      content: (
+        type: "text"
+        text: "Mar 2025 - May 2025"
+        bold: true
+        fontSize: 10
+      )
+      position: ( x: 410, y: 345 )
+    ),
+    (
+      content: (
+        type: "bullet"
+        text: "Predicted bill passability using CatBoost, achieving 75% accuracy for the 2025 session."
+        fontSize: 10
+      )
+      position: ( x: 82, y: 360 )
+    ),
+    (
+      content: (
+        type: "bullet"
+        text: "Created an OpenAI API based service to convert course documents into audio lectures (PDF2Audio)."
+        fontSize: 10
+      )
+      position: ( x: 82, y: 375 )
+    ),
+     (
+      content: (
+        type: "text"
+        text: "Data Scientist - 2 | Piramal Finance"
+        bold: true
+        fontSize: 10
+      )
+      position: ( x: 72, y: 395 )
+    ),
+    (
+      content: (
+        type: "text"
+        text: "Jun 2022 - Jul 2024"
+        bold: true
+        fontSize: 10
+      )
+      position: ( x: 410, y: 395 )
+    ),
+    (
+      content: (
+        type: "bullet"
+        text: "Led a team of 5 junior data scientists to build credit risk models, outperforming CRIF/TU scores."
+        fontSize: 10
+      )
+      position: ( x: 82, y: 410 )
+    ),
+    (
+      content: (
+        type: "bullet"
+        text: "Redeployed 10+ ML Models in production, saving ~$20k monthly spending on cloud services."
+        fontSize: 10
+      )
+      position: ( x: 82, y: 425 )
+    ),
+
+    # Projects
+    (
+      content: (
+        type: "text"
+        text: "PROJECTS"
+        fontSize: 12
+        bold: true
+        color: [0.1, 0.1, 0.1]
+      )
+      position: ( x: 72, y: 445 )
+    ),
+    (
+      content: (
+        type: "line"
+      )
+      position: ( x: 72, y: 457, x2: 540, y2: 457 )
+    ),
+    (
+      content: (
+        type: "text"
+        text: "Irregular Time Series Forecasting | Rtzen Inc."
+        bold: true
+        fontSize: 10
+      )
+      position: ( x: 72, y: 465 )
+    ),
+    (
+      content: (
+        type: "text"
+        text: "Jan 2023 - Mar 2023"
+        bold: true
+        fontSize: 10
+      )
+      position: ( x: 410, y: 465 )
+    ),
+    (
+      content: (
+        type: "bullet"
+        text: "Modeled cashflow Forecasting Architecture improving the accuracy by 60% and dockerized the project."
+        fontSize: 10
+      )
+      position: ( x: 82, y: 480 )
+    ),
+
+    # Skills
+    (
+      content: (
+        type: "text"
+        text: "SKILLS"
+        fontSize: 12
+        bold: true
+        color: [0.1, 0.1, 0.1]
+      )
+      position: ( x: 72, y: 500 )
+    ),
+    (
+      content: (
+        type: "line"
+      )
+      position: ( x: 72, y: 512, x2: 540, y2: 512 )
+    ),
+    (
+      content: (
+        type: "text"
+        text: "Languages/Tools: Advanced Excel, PowerBI, SQL, Python, C++, R, MATLAB, NoSQL, Git, Snowflake, Postgres, MongoDB"
+        fontSize: 10
+      )
+      position: ( x: 72, y: 520 )
+    ),
+    (
+      content: (
+        type: "text"
+        text: "Frameworks: LangChain, LlamaIndex, PyTorch, Hugging Face, TensorFlow, Scikit-learn, Numpy, Pandas"
+        fontSize: 10
+      )
+      position: ( x: 72, y: 535 )
+    ),
+     (
+      content: (
+        type: "text"
+        text: "Cloud: AWS Services - SageMaker, S3, Bedrock, EventBridge, Lambda, API Gateway, SNS, Glue, GCP Functions, OpenAI API"
+        fontSize: 10
+      )
+      position: ( x: 72, y: 550 )
+    ),
+
+    # Certifications
+    (
+      content: (
+        type: "text"
+        text: "CERTIFICATIONS / EXTRA-CURRICULAR"
+        fontSize: 12
+        bold: true
+        color: [0.1, 0.1, 0.1]
+      )
+      position: ( x: 72, y: 570 )
+    ),
+    (
+      content: (
+        type: "line"
+      )
+      position: ( x: 72, y: 582, x2: 540, y2: 582 )
+    ),
+    (
+      content: (
+        type: "bullet"
+        text: "2x AWS Certified - Machine Learning Specialist and Cloud Practitioner, Deep Learning Specialization (5 Courses) by Andrew NG"
+        fontSize: 10
+      )
+      position: ( x: 82, y: 590 )
+    ),
+    (
+      content: (
+        type: "bullet"
+        text: "Organized a Data Science Hackathon to hire interns/FTEs demonstrating organizational skills."
+        fontSize: 10
+      )
+      position: ( x: 82, y: 605 )
+    )
+  ]
+  basePdf: "letter"
+)
