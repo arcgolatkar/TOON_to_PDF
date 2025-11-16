@@ -1,0 +1,47 @@
+{
+  "header": {
+    "name": "Avery Patel",
+    "subtitle": "Senior ML Engineer",
+    "contact": [
+      "San Francisco, CA",
+      "avery@example.com",
+      "(555) 555-5555",
+      "linkedin.com/in/avery"
+    ]
+  },
+  "sections": [
+    {
+      "title": "Summary",
+      "paragraphs": [
+        "Hands-on engineer leading cross-functional teams to ship LLM-powered products from prototype to production."
+      ]
+    },
+    {
+      "title": "Experience",
+      "entries": [
+        {
+          "headline": "Staff ML Engineer | Fluent Systems | 2021 - Present",
+          "bullets": [
+            "Owned the architecture for a multi-tenant RAG platform serving 200+ enterprise customers.",
+            "Led a team of 6 to cut inference latency by 45% through vector cache warmups and distillation."
+          ]
+        },
+        {
+          "headline": "ML Engineer | Nova Labs | 2018 - 2021",
+          "bullets": [
+            "Designed experimentation pipelines that increased sign-up conversion by 18%.",
+            "Introduced automated offline evaluation harness reusing production traces."
+          ]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    "Python",
+    "PyTorch",
+    "LangChain",
+    "AWS",
+    "Kubernetes"
+  ]
+}
+

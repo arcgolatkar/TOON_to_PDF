@@ -1,0 +1,17 @@
+[project]
+name = "resume-builder"
+version = "0.1.0"
+description = "Opinionated resume layout engine that generates TOON for toon-to-pdf"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+dependencies = [
+    "toon-to-pdf>=0.1.0"
+]
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+resume-builder = "builder.cli:main"
+
