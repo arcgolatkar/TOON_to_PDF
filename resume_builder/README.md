@@ -37,7 +37,7 @@ Opinionated layout engine that converts structured JSON (produced by an LLM) int
 }
 ```
 
-2. **Render** using the CLI:
+2. **Render** using the CLI (JSON or TOON files are accepted—the tool auto-detects):
 
 ```bash
 cd resume_builder
@@ -48,14 +48,14 @@ resume-builder data/resume.json output/resume.pdf
 3. **Programmatic usage** is also supported:
 
 ```python
-from builder.renderer import render_resume_to_pdf
+from builder.renderer import render_resume_file_to_pdf
 
-render_resume_to_pdf(resume_data, "resume.pdf")
+render_resume_file_to_pdf("data/resume.json", "resume.pdf")
 ```
 
 ## Customization
 
-The `ResumeTheme` dataclass (in `builder/theme.py`) controls margins, fonts, colors, and spacing. Pass your own theme into the builder if you need a different look.
+The `ResumeTheme` dataclass (in `builder/theme.py`) controls margins, fonts, colors, and spacing. Default values already use tighter margins (36pt left, 32pt top, 36pt bottom), small contact text, and generous gaps to prevent overlap. Pass a custom `ResumeTheme` if you want to tweak these further.
 
 ## Tests
 

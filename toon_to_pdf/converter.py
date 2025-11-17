@@ -222,6 +222,9 @@ def _render_text_schema(pdf: Any, content: dict, position: dict, schema_index: i
         paragraph["style"] = style
 
     width = max(pdf.page.width - position["x"] - pdf.page.margin_right, 1)
+    max_width = position.get("maxWidth")
+    if max_width is not None:
+        width = min(width, float(max_width))
     height = max(pdf.page.height - position["y"] - pdf.page.margin_bottom, 1)
 
     pdf._text(
@@ -242,7 +245,12 @@ def _render_bullet_schema(pdf: Any, content: dict, position: dict, schema_index:
 
     prefix = str(content.get("prefix", "-")).strip() or "-"
     indent = float(content.get("indent", 0) or 0)
-    bullet_position = {"x": position["x"] + indent, "y": position["y"]}
+    bullet_position = {
+        "x": position["x"] + indent,
+        "y": position["y"],
+    }
+    if "maxWidth" in position:
+        bullet_position["maxWidth"] = max(position["maxWidth"] - indent, 1.0)
 
     text_content = content.copy()
     text_content["type"] = "text"
@@ -342,7 +350,17 @@ def _normalize_position(position: Any) -> dict:
     if x < 0 or y < 0:
         raise ValueError("Position coordinates must be non-negative")
 
-    return {"x": x, "y": y}
+    normalized = {"x": x, "y": y}
+    if "maxWidth" in position:
+        try:
+            normalized["maxWidth"] = float(position["maxWidth"])
+        except (TypeError, ValueError) as exc:
+            raise ValueError("maxWidth must be numeric") from exc
+    if "x2" in position:
+        normalized["x2"] = float(position["x2"])
+    if "y2" in position:
+        normalized["y2"] = float(position["y2"])
+    return normalized
 
 
 def _normalize_line_position(position: Any, content: dict, schema_index: int) -> dict:

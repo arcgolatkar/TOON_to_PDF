@@ -1,0 +1,110 @@
+{
+  "header": {
+    "name": "ARCHIT GOLATKAR",
+    "contact": [
+      "College Park, MD",
+      "(240)501-6464",
+      "arcgolatkar@gmail.com",
+      "LinkedIn",
+      "GitHub- adafcdasca"
+    ]
+  },
+  "sections": [
+    {
+      "title": "Summary",
+      "paragraphs": [
+        "Machine Learning graduate student at UMD with hands-on experience building production-ready AI/ML systems, including LLM fine-tuning, agentic AI, RAG-based chatbots, and graph-based modeling. Strong Python and deep learning background, with applied work across healthcare, finance, and education domains using cloud-native architectures and modern ML tooling."
+      ]
+    },
+    {
+      "title": "Education",
+      "entries": [
+        {
+          "headline": "University of Maryland, College Park | Master of Science, Machine Learning | GPA 3.4/4.0 | May 2026",
+          "bullets": [
+            "Coursework: Advanced Machine Learning, NLP, Cloud Architecture."
+          ]
+        },
+        {
+          "headline": "Birla Institute of Technology and Science, Pilani | B.E. Mechanical (Minor: Data Science) | GPA 3.7/4.0 | Jun 2022",
+          "bullets": [
+            "Pilani, India"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Work Experience",
+      "entries": [
+        {
+          "headline": "Data Scientist Intern | Otsuka Pharmaceuticals Inc. | May 2025 - Aug 2025 | College Park, MD",
+          "bullets": [
+            "Developed an agentic LLM-based email compliance system on Dataiku, replacing the legacy keyword search workflow and reducing false positives by ~70%.",
+            "Analyzed PKU patient journeys using graph-based modeling to identify patterns in gold-standard cases, enabling personalized drug recommendations."
+          ]
+        },
+        {
+          "headline": "AI/ML Software Engineer | Division of IT, UMD | Mar 2025 - May 2025 | College Park, MD",
+          "bullets": [
+            "Performed exploratory data analysis on Maryland legislative bills and engineered prompts with Claude API to extract features for CatBoost models, achieving 75% accuracy for 2025 bill outcomes.",
+            "Created PDF2Audio, an OpenAI API service that converts coursework documents into audio lectures."
+          ]
+        },
+        {
+          "headline": "Data Scientist - 2 | Piramal Finance | Jun 2022 - Jul 2024 | Mumbai, India",
+          "bullets": [
+            "Finetuned open-source LLMs (OPT-125M, LLaMA-3B) with LoRA to improve bank-statement tagging accuracy by 18%.",
+            "Built a RAG-based chatbot for internal document queries and FAQ responses.",
+            "Engineered ETL pipelines processing 1M+ records monthly, reducing processing time by 70% via optimized SQL and automated cleaning.",
+            "Led a team of 5 to deliver LightGBM-based credit risk models outperforming CRIF/TU scores.",
+            "Redeployed 10+ ML models using AWS serverless endpoints/SageMaker, saving ~$20k/month in cloud spend.",
+            "Managed feature-store versioning for 500+ features and accelerated SageMaker deployment scripts by 80%."
+          ]
+        },
+        {
+          "headline": "Data Scientist Intern | Piramal Finance | Jun 2021 - Dec 2021 | Remote",
+          "bullets": [
+            "Built a multi-input LSTM classifier (TensorFlow) for transaction categorization, reaching 76% accuracy.",
+            "Enhanced ETL and feature-engineering pipelines, cutting dashboard refresh time by 20%."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Projects",
+      "entries": [
+        {
+          "headline": "Irregular Time Series Forecasting | Rtzen Inc. | Jan 2023 - Mar 2023",
+          "bullets": [
+            "Modeled cashflow forecasting using ARIMA, SARIMAX, ETS, XGBoost, LSTM, and Prophet, improving accuracy by 60% and dockerizing the stack for reproducibility."
+          ]
+        },
+        {
+          "headline": "Machine Learning Intern | RtZen Inc. | Jan 2022 - Jul 2022",
+          "bullets": [
+            "Built a GPT-3.5-based feedback summarization tool with LangChain and Pydantic multi-chain pipelines for keyword/sentiment/impact extraction.",
+            "Used Pinecone vector storage for RAG-style question answering over customer feedback."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Skills",
+      "paragraphs": [
+        "Languages & Tools: Advanced Excel, PowerBI, SQL, Python, C++, R, MATLAB, NoSQL, Git, Snowflake, Postgres, MongoDB, Docker, Spacy",
+        "Frameworks: LangChain, LlamaIndex, PyTorch, Hugging Face, TensorFlow, Scikit-learn, Numpy, Pandas, OpenCV, MLFlow, Dataiku",
+        "Cloud: AWS (SageMaker, S3, Bedrock, EventBridge, Lambda, API Gateway, SNS, Glue), GCP Functions, OpenAI API, FastAPI",
+        "General: Data Analysis, Big Data, Collaboration, Data Visualization, Analytical Thinking, Communication, Predictive Modeling, Agile"
+      ]
+    },
+    {
+      "title": "Certifications & Extracurricular",
+      "bullets": [
+        "2x AWS Certified - Machine Learning Specialist and Cloud Practitioner.",
+        "Deep Learning Specialization (5 courses) by Andrew Ng.",
+        "Organized a Data Science Hackathon to recruit interns/FTEs, handling ideation through evaluation."
+      ]
+    }
+  ]
+}
+

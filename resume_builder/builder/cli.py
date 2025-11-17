@@ -1,10 +1,9 @@
 from __future__ import annotations
 
 import argparse
-import json
 from pathlib import Path
 
-from .renderer import render_resume_to_pdf
+from .renderer import render_resume_file_to_pdf
 
 
 def parse_args() -> argparse.Namespace:
@@ -16,7 +15,6 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
-    data = json.loads(args.input.read_text())
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    render_resume_to_pdf(data, args.output)
+    render_resume_file_to_pdf(args.input, args.output)
 
